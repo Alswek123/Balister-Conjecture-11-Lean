@@ -1,0 +1,13 @@
+/.lake/
+/build-*/
+*.olean
+*.ilean
+__pycache__/
+*.py[cod]
+/BBFT11.lean
+/paper/paper.pdf
+/paper/articlebody.pdf
+/paper/Rebuilt.pdf
+*.log
+*.aux
+*.out
