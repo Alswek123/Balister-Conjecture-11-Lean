@@ -54,10 +54,10 @@ To read or check the proof as one module importing only Mathlib, choose an unuse
 
 ~~~sh
 python -B -S single.py BBFT11.lean
-lake env lean -s 65536 BBFT11.lean
+lake env lean -j 1 -s 16384 "-DElab.async=false" BBFT11.lean
 ~~~
 
-The generated module ends with a check of the main theorem and its axiom report.
+The options use one worker and disable parallel elaboration to limit memory usage. The generated module ends with a check of the main theorem and its axiom report. Its SHA-256 with LF line endings is `860e8f5c9c612d9c92afccdb8fb6dd17d5515de80705d76493f776196e5623f0`.
 
 ## Scope and provenance
 
