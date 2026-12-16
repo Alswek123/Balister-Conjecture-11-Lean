@@ -1,5 +1,7 @@
 # Balister–Bollobás–Füredi–Thompson Conjecture 11 in Lean 4
 
+[Zenodo DOI 10.5281/zenodo.25289402](https://doi.org/10.5281/zenodo.25289402) · [Citation and reuse](#citation-and-reuse)
+
 [Main theorem](OddStandard.lean#L16) · [Seven-page paper](paper/Odd-secants.pdf) · [Reproduce the proof](#reproduce-the-proof) · [Kernel replay](audit/replay.txt) · [中文导读](README.zh-CN.md)
 
 For every odd prime power $q$, the minimum size of the symmetric difference of $q+2$ distinct lines of the projective plane $\mathrm{PG}(2,q)$ is
@@ -64,3 +66,11 @@ The options use one worker and disable parallel elaboration to limit memory usag
 This standalone repository contains the proof of the minimum in Conjecture 11. The [paper](paper/Odd-secants.pdf) also discusses the classification of equality cases and a collinear-triples corollary. Their additional Lean sources and replay logs are in the [extended project](https://github.com/Alswek123/no-three-in-line-ordered-sweeps/tree/159b55602eab75e31294a6e272cabe76f66fda0d/followup/arcs/odd/lean#full-proof-including-equality-in-all-odd-orders). They are not dependencies of this proof.
 
 The 31 proof modules and the paper come from [the original public snapshot](https://github.com/Alswek123/no-three-in-line-ordered-sweeps/tree/159b55602eab75e31294a6e272cabe76f66fda0d/followup/arcs/odd). The Lake project here lists only those 31 modules. [SHA256SUMS](SHA256SUMS) records the files in this repository. See [paper/](paper/) for the TeX sources.
+
+## Citation and reuse
+
+Alswek123 (2026). *A Lean 4 formalization of Balister–Bollobás–Füredi–Thompson Conjecture 11 on odd secants in finite projective planes* (version 0.1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25289402](https://doi.org/10.5281/zenodo.25289402)
+
+The [archived version](https://zenodo.org/records/25289402) preserves [commit ee561ad](https://github.com/Alswek123/Balister-Conjecture-11-Lean/tree/ee561ad895cc749f9c4507770f8bde93a85a9c74) and the [single-file proof](https://zenodo.org/records/25289402/files/BBFT11.lean?download=1). Use the version DOI above for this exact proof. The [DOI for all versions](https://doi.org/10.5281/zenodo.25289401) points to the latest archive. The [citation file](CITATION.cff) describes version 0.1.0.
+
+For this version, the original Lean and Python sources and build configuration use [0BSD](https://opensource.org/license/0bsd). The research draft, TeX sources and documentation use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). External dependencies retain their own licenses.

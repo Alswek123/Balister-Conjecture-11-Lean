@@ -1,5 +1,7 @@
 # 奇割线与 Balister 等人的猜想 11
 
+[Zenodo 版本 DOI 10.5281/zenodo.25289402](https://doi.org/10.5281/zenodo.25289402) · [引用与许可](#引用与许可)
+
 [主定理](OddStandard.lean#L16) · [七页论文](paper/Odd-secants.pdf) · [验证记录](audit/replay.txt) · [English](README.md)
 
 在有限射影平面 $\mathrm{PG}(2,q)$ 中选取 $q+2$ 条互不相同的直线。一个点若落在奇数条所选直线上，就计入这些直线的对称差。对每个奇素数幂 $q$，对称差的最小点数为
@@ -39,3 +41,9 @@ PASS kernel replay of BBFT Conjecture 11, including sharpness
 本仓库单独提供猜想 11 的最小值证明。[论文](paper/Odd-secants.pdf)还讨论了等号情形的分类和共线三元组的推论，对应的扩展证明与核验记录保留在[原综合仓库](https://github.com/Alswek123/no-three-in-line-ordered-sweeps/tree/159b55602eab75e31294a6e272cabe76f66fda0d/followup/arcs/odd/lean#full-proof-including-equality-in-all-odd-orders)。
 
 *OpenAI Codex 在用户指导下完成了论证与核验。欢迎独立审查，本文不主张已获学术认可或享有优先权。*
+
+## 引用与许可
+
+[Zenodo 归档](https://zenodo.org/records/25289402)保存了[提交 ee561ad](https://github.com/Alswek123/Balister-Conjecture-11-Lean/tree/ee561ad895cc749f9c4507770f8bde93a85a9c74)和可直接核验的[单文件证明](https://zenodo.org/records/25289402/files/BBFT11.lean?download=1)。引用这一版时，请使用 [0.1.0 版 DOI](https://doi.org/10.5281/zenodo.25289402) 或 [CITATION.cff](CITATION.cff)。[全部版本 DOI](https://doi.org/10.5281/zenodo.25289401) 指向最新归档。
+
+本版的 Lean 源码、Python 程序及构建配置采用 [0BSD](https://opensource.org/license/0bsd)。研究稿、TeX 源文件和文档采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。外部依赖保留各自的许可。

@@ -1,0 +1,22 @@
+cff-version: "1.2.0"
+type: software
+message: "Please cite the archived formalization on Zenodo. See the README for the separate terms for code and documentation."
+title: "A Lean 4 formalization of Balister–Bollobás–Füredi–Thompson Conjecture 11 on odd secants in finite projective planes"
+authors:
+  - family-names: "Alswek123"
+    affiliation: "Sichuan University"
+version: "0.1.0"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25289402"
+url: "https://zenodo.org/records/25289402"
+repository-code: "https://github.com/Alswek123/Balister-Conjecture-11-Lean"
+commit: "ee561ad895cc749f9c4507770f8bde93a85a9c74"
+keywords:
+  - "Finite geometry"
+  - "Projective planes"
+  - "Odd secants"
+  - "Symmetric difference"
+  - "Lean 4"
+  - "Mathlib"
+  - "Formal proof"
+  - "BBFT Conjecture 11"
